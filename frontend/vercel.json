@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "installCommand": "corepack enable && yarn install",
+  "buildCommand": "corepack enable && yarn next:build",
+  "outputDirectory": ".next"
+}
